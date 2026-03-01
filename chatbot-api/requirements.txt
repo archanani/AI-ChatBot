@@ -1,0 +1,5 @@
+openai
+fastapi
+uvicorn
+pydantic
+# Add other dependencies here as needed
