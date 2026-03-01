@@ -21,11 +21,19 @@ function App() {
       console.error("Error sending message:", error);
     }
   };
-    const handleKeyPress = (e) => {
-        if (e.key === "Enter") {
-          sendMessage();
-        }
-      };
+const handleKeyPress = (e) => {
+    if (e.key === "Enter") {
+      sendMessage();
+    }
+  };
+
+  const clearChat = () => {
+      fetch(`${apiUrl}/clear`, {
+          method:"POST"
+      })
+      .then(() => setChatHistory([]))
+      .catch(error => console.error("Error clearing chat:", error));
+  }
 
   return (
     <div className="chat-container">
@@ -45,6 +53,7 @@ function App() {
                 onKeyPress={handleKeyPress}
                 placeholder="Type your message here.."/>
             <button className="chat-button" onClick={sendMessage}>Send</button>
+            <button className="chat-button clear" onClick={clearChat}>Clear</button>
             </div>
         </div>
   );

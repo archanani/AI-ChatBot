@@ -16,10 +16,10 @@ python -m venv .venv; .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-3. Set your OpenAI API key in the environment (PowerShell):
+3. Set your OpenAI/GROQ API key in the environment (PowerShell):
 
 ```powershell
-$env:OPENAI_API_KEY = "sk-..."
+$env:GROQ_API_KEY = "sk-..."
 ```
 
 4. Run the script:
@@ -30,4 +30,3 @@ python src\main.py
 
 Notes:
 - Do NOT try to pip install the `os` module; it's part of Python's standard library.
-- The requirements file lists `openai` as the dependency.

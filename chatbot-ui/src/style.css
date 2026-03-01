@@ -103,4 +103,6 @@ body {
 .chat-button:hover {
   background: #357abd;
 }
-
+.chat-button.clear {
+  margin-left: 10px;
+}
